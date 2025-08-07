@@ -1,0 +1,17 @@
+{
+  "title": "Internationalisation React",
+  "description": "Ceci est une démonstration de l'utilisation de i18n avec React. Il vous permet de traduire le texte de votre application dans différentes langues. Le texte est stocké dans des fichiers JSON et peut être facilement édité.",
+  "features": {
+    "feature1": "Ceci est la première fonctionnalité",
+    "feature2": "Ceci est la deuxième fonctionnalité",
+    "feature3": "Ceci est la troisième fonctionnalité"
+  },
+  "author": "Ceci est documenté par {{author}}",
+  "count": "Vous avez cliqué sur le bouton {{count}} fois",
+  "languages": {
+    "en": "Anglais",
+    "es": "Espagnol",
+    "fr": "Français"
+  },
+  "button": "Changer de langue"
+}
